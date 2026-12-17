@@ -1,5 +1,3 @@
-# Project Overview
-
 ## 1. Introduction
 
 **Scheme Saathi** is an Agentic Citizen Service Navigator designed to simplify access to government welfare schemes and public services.
